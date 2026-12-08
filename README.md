@@ -26,6 +26,8 @@
 NDTwin keeps a live copy of a network: its topology, every flow and the bandwidth it uses, and which switches are on.
 Apps try a change on that copy first, then push the best one to the real switches.
 
+🏆 One of the five winning projects of the [2026 A\* Awards (金仝獎)](https://www.iii.org.tw/zh-TW/news/newsroom/iii-news/9e3ec417-242e-4657-bc54-95424cced572), Institute for Information Industry, Taiwan, for smart networking (Dec 2026).
+
 What it is used for:
 
 - **Some links are congested while others sit idle.** The traffic-engineering app watches every ECMP group and re-maps flows so the group's links share the load.
