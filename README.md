@@ -11,7 +11,6 @@
 - Summer intern, Network and System Laboratory, Academia Sinica — Jul 2026 — Sep 2026
 - Research Assistant, Network and System Laboratory, Academia Sinica — Sep 2026–
 - Undergraduate Researcher, Computer & Internet Architecture Lab, NCKU — Jul 2026–
-- Class representative, Purdue ECE–NCKU CSIE Dual Degree Program
 
 ## Research
 
@@ -19,7 +18,6 @@
   Patches and an exhaustive certifier: [nuevomatch-error-bound-fixes](https://github.com/Adam010341/nuevomatch-error-bound-fixes)
 - Post-quantum TLS negotiation measurement (course project): a research of how public HTTPS servers negotiate hybrid ML-KEM key exchange in TLS 1.3 [tls-pq-negotiation-scan](https://github.com/Adam010341/tls-pq-negotiation-scan).
   Found and reported bug in rustls: ([GHSA-w44r-93j7-qv28](https://github.com/rustls/rustls/security/advisories/GHSA-w44r-93j7-qv28)/CVE-2026-123611, fixed in 0.23.46).
-- Measurement validity in BMv2 benchmarking (preprint in prep) — Independent research
 
 ## [NDTwin](https://ndtwin.org): open-source network digital twin
 
