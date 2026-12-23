@@ -14,6 +14,8 @@
 
 ## Research
 
+- Performance measurement of bmv2, the reference P4 software switch: *How bmv2 Performance Numbers Depend on Build and Runtime Options*,
+  accepted as a short paper at [PAM 2027](https://pam2027.furg.br/), the Passive and Active Measurement Conference (Mar 2027).
 - Learned index structures for packet classification (capstone, NCKU CIAL, advised by Prof. Yen-Kuang Chang).
   Patches and an exhaustive certifier: [nuevomatch-error-bound-fixes](https://github.com/Adam010341/nuevomatch-error-bound-fixes)
 - Post-quantum TLS negotiation measurement (course project): a research of how public HTTPS servers negotiate hybrid ML-KEM key exchange in TLS 1.3 [tls-pq-negotiation-scan](https://github.com/Adam010341/tls-pq-negotiation-scan).
